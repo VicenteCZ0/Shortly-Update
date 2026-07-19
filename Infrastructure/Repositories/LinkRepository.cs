@@ -29,6 +29,9 @@ public sealed class LinkRepository : ILinkRepository
     public async Task AddAsync(Link link)
         => await _context.Links.AddAsync(link);
 
+    public void Delete(Link link)
+        => _context.Links.Remove(link);
+
     public Task SaveChangesAsync()
         => _context.SaveChangesAsync();
 }

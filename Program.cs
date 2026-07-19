@@ -111,6 +111,9 @@ app.MapOpenApi();
 // Serves the Scalar interactive API reference UI at /scalar/v1
 app.MapScalarApiReference();
 
+// Maps the REST API endpoints under /api from Endpoints/UrlApiEndpoint.cs
+app.MapUrlApi();
+
 // Maps the redirect endpoint GET /{shortUrl} from Endpoints/UrlRedirectEndpoint.cs
 app.MapUrlRedirect();
 
